@@ -1,0 +1,790 @@
+[
+  {
+    "description": "  Como usuario de la plataforma DemoQA\n  Quiero poder interactuar con los diferentes elementos y formularios\n  Para comprobar que el sistema funciona correctamente",
+    "elements": [
+      {
+        "description": "",
+        "id": "pruebas-automatizadas-del-proyecto-final-demoqa;interacción-con-botones-dinámicos",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Interacción con botones dinámicos",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que navego a la página principal de DemoQA",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 567000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "navego a la sección \"Elements\" y selecciono \"Buttons\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 223000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "hago un clic dinámico en el botón \"Click Me\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 137000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 14,
+            "name": "verifico que aparece el mensaje de clic dinámico",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regresion",
+            "line": 1
+          },
+          {
+            "name": "@DemoQA",
+            "line": 1
+          },
+          {
+            "name": "@Elementos",
+            "line": 10
+          },
+          {
+            "name": "@Botones",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pruebas-automatizadas-del-proyecto-final-demoqa;rellenar-y-verificar-text-box",
+        "keyword": "Scenario",
+        "line": 17,
+        "name": "Rellenar y verificar Text Box",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que navego a la página principal de DemoQA",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 176000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "navego a la sección \"Elements\" y selecciono \"Text Box\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 146000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "relleno el formulario de texto con datos válidos",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1668000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "pulso el botón de enviar",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 85000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "el sistema muestra los datos introducidos en el panel inferior",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 25000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regresion",
+            "line": 1
+          },
+          {
+            "name": "@DemoQA",
+            "line": 1
+          },
+          {
+            "name": "@Elementos",
+            "line": 16
+          },
+          {
+            "name": "@Formularios",
+            "line": 16
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pruebas-automatizadas-del-proyecto-final-demoqa;validación-de-error-en-email-del-text-box",
+        "keyword": "Scenario",
+        "line": 24,
+        "name": "Validación de error en Email del Text Box",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que navego a la página principal de DemoQA",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 200000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 25,
+            "name": "navego a la sección \"Elements\" y selecciono \"Text Box\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 293000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 26,
+            "name": "introduzco un email con formato inválido",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 415000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "pulso el botón de enviar",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "el campo email muestra un error visual y no se genera el panel de salida",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 386000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regresion",
+            "line": 1
+          },
+          {
+            "name": "@DemoQA",
+            "line": 1
+          },
+          {
+            "name": "@Elementos",
+            "line": 23
+          },
+          {
+            "name": "@Negativo",
+            "line": 23
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pruebas-automatizadas-del-proyecto-final-demoqa;buscar,-editar-y-verificar-en-web-tables",
+        "keyword": "Scenario",
+        "line": 31,
+        "name": "Buscar, editar y verificar en Web Tables",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que navego a la página principal de DemoQA",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 250000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 32,
+            "name": "navego a la sección \"Elements\" y selecciono \"Web Tables\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 280000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "busco al usuario \"Vega\" en la tabla",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 248000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 34,
+            "name": "edito su registro cambiando el email a \"wiwi@correo.com\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 837000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 35,
+            "name": "verifico que el nuevo email aparece en la primera fila de la tabla",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regresion",
+            "line": 1
+          },
+          {
+            "name": "@DemoQA",
+            "line": 1
+          },
+          {
+            "name": "@Elementos",
+            "line": 30
+          },
+          {
+            "name": "@Tablas",
+            "line": 30
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pruebas-automatizadas-del-proyecto-final-demoqa;verificar-libro-speaking-javascript-en-book-store",
+        "keyword": "Scenario",
+        "line": 38,
+        "name": "Verificar libro Speaking JavaScript en Book Store",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que navego a la página principal de DemoQA",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 173000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 39,
+            "name": "navego a la sección \"Book Store Application\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 110000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 40,
+            "name": "busco y selecciono el libro \"Speaking JavaScript\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 124000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 41,
+            "name": "verifico que el título, autor, editorial y enlace son correctos",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 98000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regresion",
+            "line": 1
+          },
+          {
+            "name": "@DemoQA",
+            "line": 1
+          },
+          {
+            "name": "@Libreria",
+            "line": 37
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pruebas-automatizadas-del-proyecto-final-demoqa;forms---rellenar-con-éxito-el-practice-form",
+        "keyword": "Scenario",
+        "line": 44,
+        "name": "Forms - Rellenar con éxito el Practice Form",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que navego a la página principal de DemoQA",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 183000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 45,
+            "name": "navego a la sección \"Forms\" y selecciono \"Practice Form\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 208000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 46,
+            "name": "relleno el Practice Form con los campos obligatorios",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 885000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 47,
+            "name": "pulso el botón de enviar",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 48,
+            "name": "aparece el modal confirmando el envío exitoso",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regresion",
+            "line": 1
+          },
+          {
+            "name": "@DemoQA",
+            "line": 1
+          },
+          {
+            "name": "@Forms",
+            "line": 43
+          },
+          {
+            "name": "@Positivo",
+            "line": 43
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pruebas-automatizadas-del-proyecto-final-demoqa;forms---validar-error-al-enviar-practice-form-vacío",
+        "keyword": "Scenario",
+        "line": 51,
+        "name": "Forms - Validar error al enviar Practice Form vacío",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que navego a la página principal de DemoQA",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 195000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 52,
+            "name": "navego a la sección \"Forms\" y selecciono \"Practice Form\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 212000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 53,
+            "name": "pulso el botón de enviar sin rellenar nada",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 72000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 54,
+            "name": "el sistema bloquea el envío y activa las validaciones visuales",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regresion",
+            "line": 1
+          },
+          {
+            "name": "@DemoQA",
+            "line": 1
+          },
+          {
+            "name": "@Forms",
+            "line": 50
+          },
+          {
+            "name": "@Negativo",
+            "line": 50
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pruebas-automatizadas-del-proyecto-final-demoqa;widgets---interactuar-con-un-tooltip",
+        "keyword": "Scenario",
+        "line": 57,
+        "name": "Widgets - Interactuar con un Tooltip",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que navego a la página principal de DemoQA",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 194000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 58,
+            "name": "navego directamente a la URL \"https://demoqa.com/tool-tips\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 208000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 59,
+            "name": "paso el ratón sobre el botón de tooltip",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 155000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 60,
+            "name": "el tooltip flotante se hace visible con el texto correcto",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 328000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regresion",
+            "line": 1
+          },
+          {
+            "name": "@DemoQA",
+            "line": 1
+          },
+          {
+            "name": "@Widgets",
+            "line": 56
+          },
+          {
+            "name": "@Tooltip",
+            "line": 56
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pruebas-automatizadas-del-proyecto-final-demoqa;widgets---navegar-entre-tabs",
+        "keyword": "Scenario",
+        "line": 63,
+        "name": "Widgets - Navegar entre Tabs",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que navego a la página principal de DemoQA",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 169000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 64,
+            "name": "navego directamente a la URL \"https://demoqa.com/tabs\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 195000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 65,
+            "name": "hago clic en la pestaña \"Origin\"",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 162000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 66,
+            "name": "el panel de contenido muestra el texto correspondiente a la pestaña",
+            "match": {
+              "location": "not available:0"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regresion",
+            "line": 1
+          },
+          {
+            "name": "@DemoQA",
+            "line": 1
+          },
+          {
+            "name": "@Widgets",
+            "line": 62
+          },
+          {
+            "name": "@Pestanas",
+            "line": 62
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "pruebas-automatizadas-del-proyecto-final-demoqa",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Pruebas automatizadas del Proyecto Final DemoQA",
+    "tags": [
+      {
+        "name": "@Regresion",
+        "line": 1
+      },
+      {
+        "name": "@DemoQA",
+        "line": 1
+      }
+    ],
+    "uri": "cypress\\e2e\\demoqa.feature"
+  }
+]
